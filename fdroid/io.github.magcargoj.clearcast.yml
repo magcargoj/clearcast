@@ -1,0 +1,25 @@
+Categories:
+  - Multimedia
+License: GPL-3.0-only
+AuthorName: magcargoj
+SourceCode: https://github.com/magcargoj/clearcast
+IssueTracker: https://github.com/magcargoj/clearcast/issues
+Changelog: https://github.com/magcargoj/clearcast/releases
+
+AutoName: ClearCast
+
+RepoType: git
+Repo: https://github.com/magcargoj/clearcast.git
+
+Builds:
+  - versionName: 1.0.0
+    versionCode: 1
+    commit: v1.0.0
+    subdir: app
+    gradle:
+      - yes
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: 1.0.0
+CurrentVersionCode: 1

@@ -1,0 +1,12 @@
+ClearCast is a focused, bloat-free open-source podcast player designed for effortless listening—especially in the car.
+
+Features:
+* Oversized, high-contrast car-friendly playback controls with dedicated -1 minute and +1 minute skip buttons
+* Granular playback speed control (0.50x to 3.00x in 0.05x steps) with pitch preservation, global or per-show speed, Trim Silence, and Volume Boost
+* Swipeable show notes right on the player screen with clickable timestamps to jump straight to chapters
+* Individual episode artwork support (RSS episode images + embedded MP3 cover art, falling back to show artwork)
+* Smart Wi-Fi auto-downloads for new episodes (only the newest episode on initial subscribe) plus full back-catalog browsing for manual downloads
+* Auto-delete downloaded audio files after listening or marking played
+* Flexible episode sorting (by date, length, show, or title) with one-tap queueing into Up Next
+* Subscribe via directory search, direct/private RSS URLs, or OPML import/export
+* 100% open source (GPLv3), no accounts, no ads, and no tracking

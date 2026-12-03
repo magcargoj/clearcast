@@ -1,0 +1,8 @@
+Initial v1.0.0 release:
+- Car-first Now Playing screen with oversized -1m / Play / +1m buttons
+- Granular 0.05x playback speed control (0.50x-3.00x), Trim Silence, and Volume Boost
+- Swipeable show notes with clickable timestamps
+- Individual episode artwork (RSS + embedded ID3)
+- Wi-Fi auto-downloads, manual back-catalog downloads, and auto-delete after listening
+- Episode sorting and one-tap queueing into Up Next
+- Podcast search, direct RSS URLs, and OPML import/export
